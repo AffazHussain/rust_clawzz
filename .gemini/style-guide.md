@@ -87,3 +87,4 @@ When reviewing PRs, pay special attention to:
 - Inadequate test coverage on security-critical code
 - Performance issues (unnecessary allocations, inefficient algorithms)
 - Breaking API changes without deprecation warnings
+- this is my project
